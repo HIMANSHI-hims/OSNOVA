@@ -382,21 +382,6 @@ Potential improvements include:
 - Improving handling of missing or out-of-scope information.
 - Optimizing inference for available hardware.
 
-These are proposed improvements unless already implemented in the current version.
-
-## Team Details
-
-**Course:** BCSE303P — Operating Systems Lab
-
-**Lab Slot:** L31 + L32
-
-**Team Number:** 19
-
-| Team member | Registration number |
-|---|---|
-| Aditya Khandelwal | 24BDS0412 |
-| Himanshi Srivastava | 24BKT0034 |
-
 **Project Repository:** [HIMANSHI-hims/OSNOVA](https://github.com/HIMANSHI-hims/OSNOVA)
 
 ## References
