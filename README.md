@@ -14,8 +14,6 @@ The primary RAG workflow uses **Qwen3:4B locally through Ollama**, while **Gemin
 
 **GitHub Repository:** https://github.com/HIMANSHI-hims/OSNOVA
 
----
-
 ## Table of Contents
 
 - [Overview](#overview)
@@ -35,8 +33,6 @@ The primary RAG workflow uses **Qwen3:4B locally through Ollama**, while **Gemin
 - [Future Enhancements](#future-enhancements)
 - [Team Details](#team-details)
 - [References](#references)
-
----
 
 ## Overview
 
