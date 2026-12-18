@@ -1,6 +1,6 @@
 # OSNOVA — AI-Powered Operating Systems Learning Assistant
 
-An intelligent, document-grounded learning assistant for Operating Systems using Retrieval-Augmented Generation (RAG).**
+An intelligent, document-grounded learning assistant for Operating Systems using Retrieval-Augmented Generation (RAG).
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
 [![LLM](https://img.shields.io/badge/Primary%20LLM-Qwen3--4B-purple)](https://ollama.com/)
