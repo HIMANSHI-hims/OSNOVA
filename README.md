@@ -8,7 +8,7 @@ An intelligent, document-grounded learning assistant for Operating Systems using
 [![Vector Database](https://img.shields.io/badge/Vector%20Database-ChromaDB-orange)](https://www.trychroma.com/)
 [![Course](https://img.shields.io/badge/Course-BCSE303P-lightgrey)](https://github.com/HIMANSHI-hims/OSNOVA)
 
-OSNOVA is an AI-powered Operating Systems learning assistant designed to help students understand concepts through answers grounded in their study materials. It combines document processing, vector-based retrieval, and language-model generation to provide an interactive learning experience.
+OSNOVA is an AI-powered Operating Systems learning assistant designed to help students understand  concepts through answers grounded in their study materials. It combines document processing, vector-based retrieval, and language-model generation to provide an interactive learning experience.
 
 The primary RAG workflow uses **Qwen3:4B locally through Ollama**, while **Gemini 3.5 Flash Lite** powers the separate Plain Chat mode through the Gemini API.
 
